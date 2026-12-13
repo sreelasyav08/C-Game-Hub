@@ -248,10 +248,10 @@ int main()
 
     do
     {
-    printf("Games available :\n");
-    printf("1. Rock Paper Scissors\n2. Number Development\n3. Mystery Escape room\n");
-    printf("Choose a game by entering the :");
-    scanf("%d",&n);
+         printf("Games available :\n");
+         printf("1. Rock Paper Scissors\n2. Number Development\n3. Mystery Escape room\n");
+         printf("Choose a game by entering the :");
+         scanf("%d",&n);
 
     if(n==1)
     {
@@ -267,6 +267,7 @@ int main()
         num_dev();
         
     }
+         
     else if(n==3)
     {
         mysteryEscape();
@@ -278,8 +279,7 @@ int main()
     
     } while (strcmp(reply,y)==0 || strcmp(reply,Y)==0 || strcmp(reply,Ye)==0);
 
-    printf("Thank you for participating .");
-    
+    printf("Thank you for participating .");    
 
     return 0;
 
